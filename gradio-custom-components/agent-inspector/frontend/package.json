@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@gradio/atoms": "0.16.1",
-    "@gradio/button": "^0.5.2",
+    "@gradio/button": "^0.5.14",
     "@gradio/column": "^0.2.0",
     "@gradio/core": "^0.18.1",
     "@gradio/icons": "^0.12.0",
