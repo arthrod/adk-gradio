@@ -27,7 +27,7 @@
     "@gradio/core": "^0.18.1",
     "@gradio/icons": "^0.12.0",
     "@gradio/json": "^0.5.24",
-    "@gradio/statustracker": "0.10.12",
+    "@gradio/statustracker": "0.12.0",
     "@gradio/tabitem": "^0.4.4",
     "@gradio/tabs": "^0.4.4",
     "@gradio/utils": "0.10.2",
