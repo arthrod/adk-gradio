@@ -24,7 +24,7 @@
     "@gradio/atoms": "0.16.1",
     "@gradio/button": "^0.5.2",
     "@gradio/column": "^0.2.0",
-    "@gradio/core": "^0.18.1",
+    "@gradio/core": "^0.29.2",
     "@gradio/icons": "^0.12.0",
     "@gradio/json": "^0.5.24",
     "@gradio/statustracker": "0.10.12",
