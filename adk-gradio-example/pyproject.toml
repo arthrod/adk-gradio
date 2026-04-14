@@ -5,7 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "google-adk>=1.1.1",
+    "google-adk>=1.28.1",
     "gradio-agent-inspector",
     "httpx>=0.28.1",
     "litellm>=1.72.0",
